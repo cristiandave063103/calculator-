@@ -1,0 +1,95 @@
+/* Container Background */
+body {
+  background-color: #796767;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  font-family: sans-serif;
+}
+
+.calculator {
+  width: 320px;
+  min-height: 500px; /* Allow it to grow if needed */
+  background: #f4f4f4;
+  border-radius: 20px;
+  padding: 30px;
+  box-sizing: border-box;
+  
+  /* Centering the rectangle on the screen */
+  margin: auto;
+  display: flex;
+  flex-direction: column; 
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  
+  /* Overall shadow for the calculator body */
+  box-shadow: 10px 10px 20px rgba(0,0,0,0.2);
+}
+
+h1 {
+  margin-top: 0;
+  color: #444;
+}
+
+/* Styling the inputs to look nice */
+input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  background: #e0e0e0;
+  box-sizing: border-box;
+  font-size: 1rem;
+  text-align: center;
+  outline: none;
+}
+
+/* --- THE GRID FIX --- */
+/* This makes the operators a 2x2 square */
+.buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr; /* Two equal columns */
+  gap: 20px; /* Space between buttons */
+  padding: 10px;
+}
+
+/* The 3D Buttons */
+button {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%; /* Circle */
+  border: none;
+  background: #ccc1c9;
+  color: #444;
+  font-size: 1.5rem;
+  font-weight: bold;
+  cursor: pointer;
+  
+  /* Centers the text inside the button */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Soft 3D shadow - Top Left White, Bottom Right Dark */
+  box-shadow: 6px 6px 12px #9da1a4, 
+             -6px -6px 12px #ffffff;
+  transition: all 0.1s ease;
+}
+
+/* 3D "Push" Effect on Click */
+button:active {
+  box-shadow: inset 4px 4px 8px #9da1a4, 
+              inset -4px -4px 8px #ffffff;
+  transform: scale(0.95);
+}
+
+#result {
+  width: 100%;
+  text-align: center;
+  border-top: 2px solid #ddd;
+  padding-top: 15px;
+  color: #333;
+}
